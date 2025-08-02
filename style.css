@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f8fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.mood {
+  text-align: center;
+}
+
+.mood__title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.mood__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  gap: 15px;
+  justify-content: center;
+}
+
+.mood__emoji {
+  font-size: 32px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.mood__emoji:hover {
+  transform: scale(1.2);
+}
