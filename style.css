@@ -44,3 +44,26 @@ body {
   text-align: center;
   color: #333;
 }
+
+form {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+input, button {
+  padding: 8px;
+  font-size: 16px;
+}
+
+#moodLogs {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+#moodLogs li {
+  margin: 5px 0;
+}
